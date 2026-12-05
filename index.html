@@ -118,8 +118,8 @@ async function getSharedStart() {
     `${SUPABASE_URL}/rest/v1/contador_belen?select=inicio&id=eq.1`,
     {
       headers: {
-        apikey: SUPABASE_KEY,
-        Authorization: `Bearer ${SUPABASE_KEY}`
+        apikey: SUPABASE_KEY
+        
       }
     }
   );
@@ -191,7 +191,7 @@ async function startSharedCounter() {
         method: "POST",
         headers: {
           apikey: SUPABASE_KEY,
-          Authorization: `Bearer ${SUPABASE_KEY}`,
+      
           "Content-Type": "application/json"
         },
         body: "{}"
